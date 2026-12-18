@@ -10,6 +10,7 @@ import { Heading } from "@/components/ui/heading";
 import { Section } from "@/components/ui/section";
 import { SectionHead } from "@/components/ui/section-head";
 import { Text } from "@/components/ui/text";
+import { WakaPay } from "@/components/wakapay";
 import { menu, services } from "@/lib/site";
 
 const headline = ["Networks.", "Servers.", "SMS.", "Payments."];
@@ -111,6 +112,8 @@ export default function Home() {
           </Container>
         </div>
       </section>
+
+      <WakaPay />
 
       <SectorList />
 
