@@ -11,6 +11,14 @@ export const site = {
     "Network consultancy, Linux servers, RapidPro SMS, Monime payments and DHIS2 for businesses and public institutions in Sierra Leone and West Africa.",
 };
 
+/** RIAH WakaPay, our Waka TV voucher shop */
+export const wakapay = {
+  url: "https://pay.riah.dev",
+  ussd: "*715*956#",
+  /** "#" must be encoded in a tel: link or the phone drops it */
+  ussdTel: "tel:*715*956%23",
+};
+
 export const nav = [
   { href: "/services", label: "Services" },
   { href: "/industries", label: "Industries" },
@@ -18,6 +26,7 @@ export const nav = [
   { href: "/about", label: "About" },
   { href: "/sponsorships", label: "Global exchange" },
   { href: "/contact", label: "Contact" },
+  { href: wakapay.url, label: "Buy Waka TV" },
 ] as const;
 
 import type { PictogramName } from "@/components/pictogram";

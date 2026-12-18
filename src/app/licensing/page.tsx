@@ -7,6 +7,7 @@ import { Pictogram } from "@/components/pictogram";
 import { Heading } from "@/components/ui/heading";
 import { Section } from "@/components/ui/section";
 import { Text } from "@/components/ui/text";
+import { WakaPay } from "@/components/wakapay";
 import { licensing } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
@@ -58,6 +59,8 @@ export default function LicensingPage() {
           Ask for a quote that combines licences with installation and support.
         </Text>
       </Section>
+
+      <WakaPay />
 
       <ServiceCards except={["licensing"]} tone="surface" />
 
